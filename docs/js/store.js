@@ -3,7 +3,7 @@
 window.MENU_ADMIN = (function () {
   'use strict';
 
-  var OWNER = 'yhyyalnahl-ai';
+  var OWNER = 'menu-app-eg';
   var REPO = 'menu-site';
   var BRANCH = 'main';
   var API = 'https://api.github.com';
