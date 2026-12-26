@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: menu-site
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: SESSION_SECRET
+        generateValue: true
+      # رابط قاعدة بيانات Postgres (Neon المجاني أو غيره). من غيره البيانات بتضيع مع restart.
+      - key: DATABASE_URL
+        sync: false
+    # لو عايز البيانات تفضل محفوظة بعد أي إعادة نشر، رقّي الخطة لـ Starter
+    # وشيل علامة التعليق عن السطور دي:
+    # disk:
+    #   name: menu-data
+    #   mountPath: /var/data
+    #   sizeGB: 1
