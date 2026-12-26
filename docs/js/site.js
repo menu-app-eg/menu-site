@@ -215,7 +215,7 @@
     state.route = routeFromPath(path);
     state.q = '';
     if (push) {
-      var h = path === '/' ? '#' : '#' + path;
+      var h = path === '/' ? '#' : (path.charAt(0) === '#' ? path : '#' + path);
       if (location.hash !== h) { location.hash = h; }
     }
     render();
