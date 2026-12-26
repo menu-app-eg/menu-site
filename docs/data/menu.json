@@ -1851,6 +1851,15 @@
      "image": "",
      "price": 75,
      "price2": null
+    },
+    {
+     "id": "i_81669ak91g",
+     "name": "صنف جديد",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": null,
+     "price2": null
     }
    ]
   },
