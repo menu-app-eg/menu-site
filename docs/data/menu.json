@@ -1,0 +1,2172 @@
+{
+ "brand": "",
+ "updatedAt": null,
+ "sections": [
+  {
+   "id": "s01",
+   "slug": "عصائر-طبيعية",
+   "title": "عصائر طبيعية",
+   "subtitle": "معصور طازة على الطلب",
+   "image": "img/sections/juices.jpg",
+   "priceLabels": [
+    "",
+    ""
+   ],
+   "items": [
+    {
+     "id": "s01-i01",
+     "name": "برتقال",
+     "note": "",
+     "group": "",
+     "image": "img/sections/orange.jpg",
+     "price": 40,
+     "price2": 35
+    },
+    {
+     "id": "s01-i02",
+     "name": "ليمون",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": null,
+     "price2": 30
+    },
+    {
+     "id": "s01-i03",
+     "name": "ليمون نعناع",
+     "note": "",
+     "group": "",
+     "image": "img/sections/green.jpg",
+     "price": null,
+     "price2": 35
+    },
+    {
+     "id": "s01-i04",
+     "name": "ليمون بلح",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": null,
+     "price2": 40
+    },
+    {
+     "id": "s01-i05",
+     "name": "فراولة",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 45,
+     "price2": 40
+    },
+    {
+     "id": "s01-i06",
+     "name": "جوافة",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 45,
+     "price2": 40
+    },
+    {
+     "id": "s01-i07",
+     "name": "بطيخ",
+     "note": "",
+     "group": "",
+     "image": "img/sections/watermelon.jpg",
+     "price": 45,
+     "price2": 40
+    },
+    {
+     "id": "s01-i08",
+     "name": "بطيخ نعناع",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 50,
+     "price2": 45
+    },
+    {
+     "id": "s01-i09",
+     "name": "بطيخ فراولة نعناع",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 55,
+     "price2": 50
+    },
+    {
+     "id": "s01-i10",
+     "name": "كانتلوب",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 55,
+     "price2": 40
+    },
+    {
+     "id": "s01-i11",
+     "name": "موز باللبن",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 45,
+     "price2": null
+    },
+    {
+     "id": "s01-i12",
+     "name": "بلح باللبن",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 50,
+     "price2": null
+    },
+    {
+     "id": "s01-i13",
+     "name": "يوسفي",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 35,
+     "price2": null
+    },
+    {
+     "id": "s01-i14",
+     "name": "تين شوكي",
+     "note": "حسب الموسم",
+     "group": "",
+     "image": "",
+     "price": null,
+     "price2": null
+    },
+    {
+     "id": "s01-i15",
+     "name": "خوخ",
+     "note": "حسب الموسم",
+     "group": "",
+     "image": "",
+     "price": null,
+     "price2": null
+    },
+    {
+     "id": "s01-i16",
+     "name": "أناناس",
+     "note": "حسب الموسم",
+     "group": "",
+     "image": "",
+     "price": null,
+     "price2": null
+    },
+    {
+     "id": "s01-i17",
+     "name": "كيوي",
+     "note": "حسب الموسم",
+     "group": "",
+     "image": "",
+     "price": null,
+     "price2": null
+    },
+    {
+     "id": "s01-i18",
+     "name": "رمان",
+     "note": "حسب الموسم",
+     "group": "",
+     "image": "img/sections/pomegranate.jpg",
+     "price": null,
+     "price2": null
+    },
+    {
+     "id": "s01-i19",
+     "name": "تفاح مستورد",
+     "note": "حسب الموسم",
+     "group": "",
+     "image": "",
+     "price": null,
+     "price2": null
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "slug": "عصائر-شرقي",
+   "title": "عصائر شرقي",
+   "subtitle": "قصب وعناب وخروب وتمر",
+   "image": "img/sections/eastern.jpg",
+   "priceLabels": [
+    "",
+    ""
+   ],
+   "items": [
+    {
+     "id": "s02-i01",
+     "name": "قصب",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 15,
+     "price2": 20
+    },
+    {
+     "id": "s02-i02",
+     "name": "قصب باللبن",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 30,
+     "price2": 25
+    },
+    {
+     "id": "s02-i03",
+     "name": "قصب بالتينيس",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 40,
+     "price2": 35
+    },
+    {
+     "id": "s02-i04",
+     "name": "قصب على سوبيا",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 25,
+     "price2": 35
+    },
+    {
+     "id": "s02-i05",
+     "name": "قصب ليمون",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 25,
+     "price2": 30
+    },
+    {
+     "id": "s02-i06",
+     "name": "قصب جزر",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 30,
+     "price2": 25
+    },
+    {
+     "id": "s02-i07",
+     "name": "قصب برتقال",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 30,
+     "price2": 25
+    },
+    {
+     "id": "s02-i08",
+     "name": "قصب حلاوة",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 35,
+     "price2": 30
+    },
+    {
+     "id": "s02-i09",
+     "name": "تمر",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 20,
+     "price2": 25
+    },
+    {
+     "id": "s02-i10",
+     "name": "تمر على سوبيا",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 30,
+     "price2": 20
+    },
+    {
+     "id": "s02-i11",
+     "name": "خروب",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 25,
+     "price2": 25
+    },
+    {
+     "id": "s02-i12",
+     "name": "عناب",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 30,
+     "price2": 20
+    },
+    {
+     "id": "s02-i13",
+     "name": "جزر",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 40,
+     "price2": 25
+    },
+    {
+     "id": "s02-i14",
+     "name": "دوم",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": null,
+     "price2": 25
+    },
+    {
+     "id": "s02-i15",
+     "name": "دوم باللبن",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 20,
+     "price2": 30
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "slug": "عالم-المانجو",
+   "title": "عالم المانجو",
+   "subtitle": "مانجو طبيعي بكل الخلطات",
+   "image": "img/sections/mango.jpg",
+   "priceLabels": [
+    "",
+    ""
+   ],
+   "items": [
+    {
+     "id": "s03-i01",
+     "name": "مانجو",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 45,
+     "price2": 50
+    },
+    {
+     "id": "s03-i02",
+     "name": "مانجو فراولة",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 45,
+     "price2": 50
+    },
+    {
+     "id": "s03-i03",
+     "name": "مانجو موز",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 45,
+     "price2": 50
+    },
+    {
+     "id": "s03-i04",
+     "name": "مانجو خوخ",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 50,
+     "price2": 60
+    },
+    {
+     "id": "s03-i05",
+     "name": "مانجو أناناس",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 50,
+     "price2": 60
+    },
+    {
+     "id": "s03-i06",
+     "name": "مانجو كيوي",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 60,
+     "price2": 70
+    },
+    {
+     "id": "s03-i07",
+     "name": "مانجو تفاح",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 60,
+     "price2": 70
+    },
+    {
+     "id": "s03-i08",
+     "name": "مانجو باللبن",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 65,
+     "price2": 70
+    },
+    {
+     "id": "s03-i09",
+     "name": "مانجو أيس",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 65,
+     "price2": 70
+    },
+    {
+     "id": "s03-i10",
+     "name": "مانجو بطيخ",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 65,
+     "price2": 70
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "slug": "عالم-الأفوكادو",
+   "title": "عالم الأفوكادو",
+   "subtitle": "أفوكادو طبيعي وخلطات الطاقة",
+   "image": "img/sections/avocado.jpg",
+   "priceLabels": [
+    "",
+    ""
+   ],
+   "items": [
+    {
+     "id": "s04-i01",
+     "name": "أفوكادو عسل",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 100,
+     "price2": null
+    },
+    {
+     "id": "s04-i02",
+     "name": "أفوكادو كيوي",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 100,
+     "price2": null
+    },
+    {
+     "id": "s04-i03",
+     "name": "أفوكادو مانجو",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 100,
+     "price2": null
+    },
+    {
+     "id": "s04-i04",
+     "name": "أفوكادو جنتريل",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 100,
+     "price2": null
+    },
+    {
+     "id": "s04-i05",
+     "name": "أفوكادو كاجو",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 130,
+     "price2": null
+    },
+    {
+     "id": "s04-i06",
+     "name": "أفوكادو بندق",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 130,
+     "price2": null
+    },
+    {
+     "id": "s04-i07",
+     "name": "أفوكادو لوز",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 130,
+     "price2": null
+    },
+    {
+     "id": "s04-i08",
+     "name": "أفوكادو ميكس مكسرات",
+     "note": "أفوكادو + كاجو + بندق + لوز",
+     "group": "",
+     "image": "",
+     "price": 130,
+     "price2": null
+    },
+    {
+     "id": "s04-i09",
+     "name": "أفوكادو بلح",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 100,
+     "price2": null
+    },
+    {
+     "id": "s04-i10",
+     "name": "أفوكادو موز",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 100,
+     "price2": null
+    },
+    {
+     "id": "s04-i11",
+     "name": "الباور العالي",
+     "note": "أفوكادو + كيوي + جزر + جريب + كاجو + بندق + لوز + عسل",
+     "group": "",
+     "image": "",
+     "price": 130,
+     "price2": null
+    },
+    {
+     "id": "s04-i12",
+     "name": "سوبر فياجرا",
+     "note": "أفوكادو + كيوي + جزر + جريب + حلاوة + عسل + لبن",
+     "group": "",
+     "image": "",
+     "price": 130,
+     "price2": null
+    },
+    {
+     "id": "s04-i13",
+     "name": "المبروجيني",
+     "note": "أفوكادو + لوز + بندق + كاجو + جزر + عسل",
+     "group": "",
+     "image": "",
+     "price": 130,
+     "price2": null
+    },
+    {
+     "id": "s04-i14",
+     "name": "باور أفوكادو درينك",
+     "note": "أفوكادو + كاجو + بندق + لوز + حلاوة + عسل + لبن",
+     "group": "",
+     "image": "",
+     "price": 130,
+     "price2": null
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "slug": "عالم-المكسرات",
+   "title": "عالم المكسرات",
+   "subtitle": "خلطات فواكه بالمكسرات والزبادي",
+   "image": "img/sections/fruits.jpg",
+   "priceLabels": [
+    "",
+    ""
+   ],
+   "items": [
+    {
+     "id": "s05-i01",
+     "name": "بينا كولاد",
+     "note": "أناناس + برتقال + جوز هند",
+     "group": "",
+     "image": "",
+     "price": 90,
+     "price2": null
+    },
+    {
+     "id": "s05-i02",
+     "name": "ميكس",
+     "note": "بلح + موز + مانجو + تفاح + لبن",
+     "group": "",
+     "image": "",
+     "price": 80,
+     "price2": null
+    },
+    {
+     "id": "s05-i03",
+     "name": "فرافيرو",
+     "note": "مانجو + موز + لبن + أيس",
+     "group": "",
+     "image": "",
+     "price": 75,
+     "price2": null
+    },
+    {
+     "id": "s05-i04",
+     "name": "بطوط",
+     "note": "فراولة + موز + أيس",
+     "group": "",
+     "image": "",
+     "price": 75,
+     "price2": null
+    },
+    {
+     "id": "s05-i05",
+     "name": "كثافة",
+     "note": "مانجو + موز + أيس",
+     "group": "",
+     "image": "",
+     "price": 75,
+     "price2": null
+    },
+    {
+     "id": "s05-i06",
+     "name": "أصفماني",
+     "note": "مانجو + زبادي + لبن + أيس",
+     "group": "",
+     "image": "",
+     "price": 75,
+     "price2": null
+    },
+    {
+     "id": "s05-i07",
+     "name": "انتعاش",
+     "note": "تفاح + ليمون + نعناع",
+     "group": "",
+     "image": "",
+     "price": 80,
+     "price2": null
+    },
+    {
+     "id": "s05-i08",
+     "name": "فيتامين سي",
+     "note": "جوافة + برتقال + ليمون + عسل",
+     "group": "",
+     "image": "",
+     "price": 60,
+     "price2": null
+    },
+    {
+     "id": "s05-i09",
+     "name": "جوجل",
+     "note": "مانجو + أناناس + لبن + أيس",
+     "group": "",
+     "image": "",
+     "price": 90,
+     "price2": null
+    },
+    {
+     "id": "s05-i10",
+     "name": "هيرو",
+     "note": "أناناس + خوخ + برتقال",
+     "group": "",
+     "image": "",
+     "price": 95,
+     "price2": null
+    },
+    {
+     "id": "s05-i11",
+     "name": "أبو تريكو",
+     "note": "أناناس + موز + فراولة + أيس",
+     "group": "",
+     "image": "",
+     "price": 95,
+     "price2": null
+    },
+    {
+     "id": "s05-i12",
+     "name": "صاروخ",
+     "note": "أناناس + موز + مانجو + أيس",
+     "group": "",
+     "image": "",
+     "price": 90,
+     "price2": null
+    },
+    {
+     "id": "s05-i13",
+     "name": "الشبح",
+     "note": "بلدي + كيوي + تفاح",
+     "group": "",
+     "image": "",
+     "price": 90,
+     "price2": null
+    },
+    {
+     "id": "s05-i14",
+     "name": "سيمبا",
+     "note": "بوريو + بلح + لبن + أيس",
+     "group": "",
+     "image": "",
+     "price": 90,
+     "price2": null
+    },
+    {
+     "id": "s05-i15",
+     "name": "أكسفورد",
+     "note": "أناناس + مانجو + جوز هند",
+     "group": "",
+     "image": "",
+     "price": 95,
+     "price2": null
+    },
+    {
+     "id": "s05-i16",
+     "name": "فيفا",
+     "note": "بلح + موز + أيس",
+     "group": "",
+     "image": "",
+     "price": 75,
+     "price2": null
+    },
+    {
+     "id": "s05-i17",
+     "name": "الحد الجميل",
+     "note": "برقوق + بلدي + موز + أيس",
+     "group": "",
+     "image": "",
+     "price": 90,
+     "price2": null
+    },
+    {
+     "id": "s05-i18",
+     "name": "فريش",
+     "note": "فراولة + جوافة + تفاح + موز",
+     "group": "",
+     "image": "",
+     "price": 80,
+     "price2": null
+    },
+    {
+     "id": "s05-i19",
+     "name": "هركليز",
+     "note": "كيوي + بلح + لبن + أيس",
+     "group": "",
+     "image": "",
+     "price": 90,
+     "price2": null
+    },
+    {
+     "id": "s05-i20",
+     "name": "عوار القلب",
+     "note": "مانجو + فراولة + موز + لبن",
+     "group": "",
+     "image": "",
+     "price": 80,
+     "price2": null
+    },
+    {
+     "id": "s05-i21",
+     "name": "شقاوة",
+     "note": "بلح + بندق + أيس",
+     "group": "",
+     "image": "",
+     "price": 125,
+     "price2": null
+    },
+    {
+     "id": "s05-i22",
+     "name": "فرشخة",
+     "note": "بلح + كاجو + أيس",
+     "group": "",
+     "image": "",
+     "price": 125,
+     "price2": null
+    },
+    {
+     "id": "s05-i23",
+     "name": "نعشة",
+     "note": "مانجو أو فراولة + أيس + كاجو",
+     "group": "",
+     "image": "",
+     "price": 125,
+     "price2": null
+    },
+    {
+     "id": "s05-i24",
+     "name": "دردشة",
+     "note": "مانجو أو فراولة + أيس + بندق",
+     "group": "",
+     "image": "",
+     "price": 125,
+     "price2": null
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "slug": "عالم-السوبيا",
+   "title": "عالم السوبيا",
+   "subtitle": "سوبيا طبيعي وخلطات",
+   "image": "img/sections/soubia.jpg",
+   "priceLabels": [
+    "",
+    ""
+   ],
+   "items": [
+    {
+     "id": "s06-i01",
+     "name": "سوبيا طبيعي",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 35,
+     "price2": 30
+    },
+    {
+     "id": "s06-i02",
+     "name": "سوبيا مانجو",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 60,
+     "price2": null
+    },
+    {
+     "id": "s06-i03",
+     "name": "سوبيا فراولة",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 70,
+     "price2": null
+    },
+    {
+     "id": "s06-i04",
+     "name": "سوبيا توتيكيز",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 70,
+     "price2": null
+    },
+    {
+     "id": "s06-i05",
+     "name": "سوبيا أوريو",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 70,
+     "price2": null
+    },
+    {
+     "id": "s06-i06",
+     "name": "سوبيا لوتس",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 70,
+     "price2": null
+    },
+    {
+     "id": "s06-i07",
+     "name": "سوبيا نوتيلا",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 70,
+     "price2": null
+    },
+    {
+     "id": "s06-i08",
+     "name": "سوبيا موكا",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 70,
+     "price2": null
+    },
+    {
+     "id": "s06-i09",
+     "name": "سوبيا بلح",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 60,
+     "price2": null
+    },
+    {
+     "id": "s06-i10",
+     "name": "سوبيا موز باللبن",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 70,
+     "price2": null
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "slug": "عالم-الميلك-شيك",
+   "title": "عالم الميلك شيك",
+   "subtitle": "ميلك شيك تقيل وبارد",
+   "image": "img/sections/milkshake.jpg",
+   "priceLabels": [
+    "",
+    ""
+   ],
+   "items": [
+    {
+     "id": "s07-i01",
+     "name": "فانيليا",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 75,
+     "price2": null
+    },
+    {
+     "id": "s07-i02",
+     "name": "شوكولاتة",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 75,
+     "price2": null
+    },
+    {
+     "id": "s07-i03",
+     "name": "نوتيلا",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 80,
+     "price2": null
+    },
+    {
+     "id": "s07-i04",
+     "name": "مانجو",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 75,
+     "price2": null
+    },
+    {
+     "id": "s07-i05",
+     "name": "موكا",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 75,
+     "price2": null
+    },
+    {
+     "id": "s07-i06",
+     "name": "كراميل",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 75,
+     "price2": null
+    },
+    {
+     "id": "s07-i07",
+     "name": "أوريو",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 75,
+     "price2": null
+    },
+    {
+     "id": "s07-i08",
+     "name": "بوريو",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 75,
+     "price2": null
+    },
+    {
+     "id": "s07-i09",
+     "name": "توت أزرق",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 75,
+     "price2": null
+    },
+    {
+     "id": "s07-i10",
+     "name": "توت أحمر",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 75,
+     "price2": null
+    },
+    {
+     "id": "s07-i11",
+     "name": "لوتس",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 80,
+     "price2": null
+    },
+    {
+     "id": "s07-i12",
+     "name": "ميكس بيري",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 75,
+     "price2": null
+    },
+    {
+     "id": "s07-i13",
+     "name": "مارشميلو",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 80,
+     "price2": null
+    },
+    {
+     "id": "s07-i14",
+     "name": "ليمون نعناع",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 75,
+     "price2": null
+    },
+    {
+     "id": "s07-i15",
+     "name": "كيوي",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 95,
+     "price2": null
+    },
+    {
+     "id": "s07-i16",
+     "name": "نواعم",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 70,
+     "price2": null
+    },
+    {
+     "id": "s07-i17",
+     "name": "فستق",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 100,
+     "price2": null
+    },
+    {
+     "id": "s07-i18",
+     "name": "لوز فانيليا",
+     "note": "",
+     "group": "بالمكسرات",
+     "image": "",
+     "price": 130,
+     "price2": null
+    },
+    {
+     "id": "s07-i19",
+     "name": "كاجو فانيليا",
+     "note": "",
+     "group": "بالمكسرات",
+     "image": "",
+     "price": 130,
+     "price2": null
+    },
+    {
+     "id": "s07-i20",
+     "name": "بندق فانيليا",
+     "note": "",
+     "group": "بالمكسرات",
+     "image": "",
+     "price": 130,
+     "price2": null
+    },
+    {
+     "id": "s07-i21",
+     "name": "سوداني فانيليا",
+     "note": "",
+     "group": "بالمكسرات",
+     "image": "",
+     "price": 80,
+     "price2": null
+    },
+    {
+     "id": "s07-i22",
+     "name": "جوز هند فانيليا",
+     "note": "",
+     "group": "بالمكسرات",
+     "image": "",
+     "price": 80,
+     "price2": null
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "slug": "عشاق-الشيكولاتة",
+   "title": "عشاق الشيكولاتة",
+   "subtitle": "شيكولاتة بكل الأنواع",
+   "image": "img/sections/chocolate.jpg",
+   "priceLabels": [
+    "",
+    ""
+   ],
+   "items": [
+    {
+     "id": "s08-i01",
+     "name": "أوريو",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 85,
+     "price2": null
+    },
+    {
+     "id": "s08-i02",
+     "name": "بوريو",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 80,
+     "price2": null
+    },
+    {
+     "id": "s08-i03",
+     "name": "هوموز",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 80,
+     "price2": null
+    },
+    {
+     "id": "s08-i04",
+     "name": "تونيكيز",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 80,
+     "price2": null
+    },
+    {
+     "id": "s08-i05",
+     "name": "براونيز",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 85,
+     "price2": null
+    },
+    {
+     "id": "s08-i06",
+     "name": "مالتيزر",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 100,
+     "price2": null
+    },
+    {
+     "id": "s08-i07",
+     "name": "كيندر",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 100,
+     "price2": null
+    },
+    {
+     "id": "s08-i08",
+     "name": "جالاكسي",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 90,
+     "price2": null
+    },
+    {
+     "id": "s08-i09",
+     "name": "كادبوري",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 90,
+     "price2": null
+    },
+    {
+     "id": "s08-i10",
+     "name": "كيت كات",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 100,
+     "price2": null
+    },
+    {
+     "id": "s08-i11",
+     "name": "سنيكرز",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 90,
+     "price2": null
+    },
+    {
+     "id": "s08-i12",
+     "name": "مارس",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 90,
+     "price2": null
+    },
+    {
+     "id": "s08-i13",
+     "name": "توييكس",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 90,
+     "price2": null
+    },
+    {
+     "id": "s08-i14",
+     "name": "فلوتس",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 90,
+     "price2": null
+    },
+    {
+     "id": "s08-i15",
+     "name": "باونتي",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 85,
+     "price2": null
+    },
+    {
+     "id": "s08-i16",
+     "name": "فيرورشية",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 120,
+     "price2": null
+    },
+    {
+     "id": "s08-i17",
+     "name": "رافايلو",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 100,
+     "price2": null
+    },
+    {
+     "id": "s08-i18",
+     "name": "سوبر بوريو",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 120,
+     "price2": null
+    },
+    {
+     "id": "s08-i19",
+     "name": "سوبر أوريو",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 120,
+     "price2": null
+    },
+    {
+     "id": "s08-i20",
+     "name": "سوبر هوموز",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 120,
+     "price2": null
+    },
+    {
+     "id": "s08-i21",
+     "name": "سوبر تونيكيز",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 120,
+     "price2": null
+    },
+    {
+     "id": "s08-i22",
+     "name": "توربيني",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 120,
+     "price2": null
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "slug": "سموزي",
+   "title": "سموزي",
+   "subtitle": "فواكه مخلوطة بالتلج",
+   "image": "img/sections/smoothie.jpg",
+   "priceLabels": [
+    "",
+    ""
+   ],
+   "items": [
+    {
+     "id": "s09-i01",
+     "name": "مانجو",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 65,
+     "price2": null
+    },
+    {
+     "id": "s09-i02",
+     "name": "فراولة",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 65,
+     "price2": null
+    },
+    {
+     "id": "s09-i03",
+     "name": "بطيخ",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 65,
+     "price2": null
+    },
+    {
+     "id": "s09-i04",
+     "name": "خوخ",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 70,
+     "price2": null
+    },
+    {
+     "id": "s09-i05",
+     "name": "ليمون",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 60,
+     "price2": null
+    },
+    {
+     "id": "s09-i06",
+     "name": "ليمون نعناع",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 60,
+     "price2": null
+    },
+    {
+     "id": "s09-i07",
+     "name": "توت أحمر",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 70,
+     "price2": null
+    },
+    {
+     "id": "s09-i08",
+     "name": "توت أزرق",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 70,
+     "price2": null
+    },
+    {
+     "id": "s09-i09",
+     "name": "تين شوكي",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 70,
+     "price2": null
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "slug": "عالم-الموهيتو",
+   "title": "عالم الموهيتو",
+   "subtitle": "موهيتو بالنعناع والليمون",
+   "image": "img/sections/mojito.jpg",
+   "priceLabels": [
+    "",
+    ""
+   ],
+   "items": [
+    {
+     "id": "s10-i01",
+     "name": "البرازيلي",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 60,
+     "price2": null
+    },
+    {
+     "id": "s10-i02",
+     "name": "توت أزرق",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 60,
+     "price2": null
+    },
+    {
+     "id": "s10-i03",
+     "name": "توت أحمر",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 60,
+     "price2": null
+    },
+    {
+     "id": "s10-i04",
+     "name": "ميكس بيري",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 60,
+     "price2": null
+    },
+    {
+     "id": "s10-i05",
+     "name": "عنب مشمش",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 60,
+     "price2": null
+    },
+    {
+     "id": "s10-i06",
+     "name": "فراولة",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 60,
+     "price2": null
+    },
+    {
+     "id": "s10-i07",
+     "name": "كريب",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 60,
+     "price2": null
+    },
+    {
+     "id": "s10-i08",
+     "name": "ميكس بيري ورديبل",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 120,
+     "price2": null
+    },
+    {
+     "id": "s10-i09",
+     "name": "جيلي كولا",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 60,
+     "price2": null
+    },
+    {
+     "id": "s10-i10",
+     "name": "تفاح أخضر",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 60,
+     "price2": null
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "slug": "عالم-الكوكتيل",
+   "title": "عالم الكوكتيل",
+   "subtitle": "كوكتيل فواكه وطواجن",
+   "image": "img/sections/cocktail.jpg",
+   "priceLabels": [
+    "",
+    ""
+   ],
+   "items": [
+    {
+     "id": "s11-i01",
+     "name": "كوكتيل سادة",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 40,
+     "price2": null
+    },
+    {
+     "id": "s11-i02",
+     "name": "كوكتيل بالنيس",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 60,
+     "price2": null
+    },
+    {
+     "id": "s11-i03",
+     "name": "علية فروت سالات",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 65,
+     "price2": null
+    },
+    {
+     "id": "s11-i04",
+     "name": "فروت سالات بالنيس",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 85,
+     "price2": null
+    },
+    {
+     "id": "s11-i05",
+     "name": "علية فروت سالات بالنيس + بوريو",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 100,
+     "price2": null
+    },
+    {
+     "id": "s11-i06",
+     "name": "قنبلة",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 95,
+     "price2": null
+    },
+    {
+     "id": "s11-i07",
+     "name": "سوبر قنبلة",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 115,
+     "price2": null
+    },
+    {
+     "id": "s11-i08",
+     "name": "نص قرية",
+     "note": "أرز + قطع فواكه + حلويات + قشطة + مكسرات + أيس",
+     "group": "",
+     "image": "",
+     "price": 70,
+     "price2": null
+    },
+    {
+     "id": "s11-i09",
+     "name": "رمان حب",
+     "note": "حسب الموسم",
+     "group": "",
+     "image": "",
+     "price": null,
+     "price2": null
+    },
+    {
+     "id": "s11-i10",
+     "name": "الديناصور",
+     "note": "أرز + بلح + كثافة + قشطة + مانجو + قطع + أيس + مكسرات + لبن",
+     "group": "",
+     "image": "",
+     "price": 130,
+     "price2": null
+    },
+    {
+     "id": "s11-i11",
+     "name": "الكبير أوي",
+     "note": "أفوكادو + كيوي + بلح + تفاح + عسل + مكسرات + أيس",
+     "group": "",
+     "image": "",
+     "price": 150,
+     "price2": null
+    },
+    {
+     "id": "s11-i12",
+     "name": "برايس",
+     "note": "مانجو + قطع + قشطة + عسل + مكسرات + أيس",
+     "group": "",
+     "image": "",
+     "price": 130,
+     "price2": null
+    },
+    {
+     "id": "s11-i13",
+     "name": "مانجو قطع أيس",
+     "note": "حسب الموسم",
+     "group": "",
+     "image": "",
+     "price": null,
+     "price2": null
+    },
+    {
+     "id": "s11-i14",
+     "name": "موز أسبيشيال",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 100,
+     "price2": null
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "slug": "عالم-الدايت",
+   "title": "عالم الدايت",
+   "subtitle": "عصائر خفيفة من غير سكر",
+   "image": "img/sections/diet.jpg",
+   "priceLabels": [
+    "",
+    ""
+   ],
+   "items": [
+    {
+     "id": "s12-i01",
+     "name": "دايت أفوكادو",
+     "note": "أناناس + برتقال + ليمون",
+     "group": "",
+     "image": "",
+     "price": 90,
+     "price2": null
+    },
+    {
+     "id": "s12-i02",
+     "name": "دايت الرشاقة",
+     "note": "كيوي + تفاح + جزر",
+     "group": "",
+     "image": "",
+     "price": 85,
+     "price2": null
+    },
+    {
+     "id": "s12-i03",
+     "name": "ميكس",
+     "note": "كيوي + جزر + ليمون",
+     "group": "",
+     "image": "",
+     "price": 85,
+     "price2": null
+    },
+    {
+     "id": "s12-i04",
+     "name": "جديد أفوكادو",
+     "note": "تفاح أخضر + أناناس + برتقال",
+     "group": "",
+     "image": "",
+     "price": 90,
+     "price2": null
+    },
+    {
+     "id": "s12-i05",
+     "name": "عود فرنساوي",
+     "note": "تفاح أخضر + أناناس + خوخ",
+     "group": "",
+     "image": "",
+     "price": 90,
+     "price2": null
+    },
+    {
+     "id": "s12-i06",
+     "name": "راني",
+     "note": "تفاح + موز + برتقال",
+     "group": "",
+     "image": "",
+     "price": 75,
+     "price2": null
+    },
+    {
+     "id": "s12-i07",
+     "name": "جين",
+     "note": "كيوي + تفاح أخضر + موز",
+     "group": "",
+     "image": "",
+     "price": 90,
+     "price2": null
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "slug": "عالم-الزبادي",
+   "title": "عالم الزبادي",
+   "subtitle": "زبادي طبيعي وفواكه",
+   "image": "img/sections/yogurt.jpg",
+   "priceLabels": [
+    "",
+    ""
+   ],
+   "items": [
+    {
+     "id": "s13-i01",
+     "name": "زبادي عسل",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 50,
+     "price2": null
+    },
+    {
+     "id": "s13-i02",
+     "name": "زبادي فواكه عصير",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 70,
+     "price2": null
+    },
+    {
+     "id": "s13-i03",
+     "name": "زبادي فواكه قطع",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 80,
+     "price2": null
+    },
+    {
+     "id": "s13-i04",
+     "name": "زبادي بلوبيري",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 75,
+     "price2": null
+    },
+    {
+     "id": "s13-i05",
+     "name": "زبادي توت بري أحمر",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 75,
+     "price2": null
+    },
+    {
+     "id": "s13-i06",
+     "name": "زبادي مانجو",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 70,
+     "price2": null
+    },
+    {
+     "id": "s13-i07",
+     "name": "زبادي فراولة",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 70,
+     "price2": null
+    },
+    {
+     "id": "s13-i08",
+     "name": "زبادي خوخ",
+     "note": "",
+     "group": "",
+     "image": "",
+     "price": 75,
+     "price2": null
+    },
+    {
+     "id": "s13-i09",
+     "name": "زبادي ميكس بيري",
+     "note": "أزرق + أحمر + فراولة",
+     "group": "",
+     "image": "",
+     "price": 75,
+     "price2": null
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "slug": "آيس-كريم",
+   "title": "آيس كريم",
+   "subtitle": "بوظة وآيس كريم",
+   "image": "img/sections/icecream.jpg",
+   "priceLabels": [
+    "",
+    ""
+   ],
+   "items": [
+    {
+     "id": "s14-i01",
+     "name": "بوظة واحدة",
+     "note": "",
+     "group": "بوظة",
+     "image": "",
+     "price": 25,
+     "price2": null
+    },
+    {
+     "id": "s14-i02",
+     "name": "بوظتين",
+     "note": "",
+     "group": "بوظة",
+     "image": "",
+     "price": 40,
+     "price2": null
+    },
+    {
+     "id": "s14-i03",
+     "name": "ثلاث بوظات",
+     "note": "",
+     "group": "بوظة",
+     "image": "",
+     "price": 55,
+     "price2": null
+    },
+    {
+     "id": "s14-i04",
+     "name": "آيس كريم أمريكي",
+     "note": "",
+     "group": "أمريكي وكاجو",
+     "image": "",
+     "price": 110,
+     "price2": null
+    },
+    {
+     "id": "s14-i05",
+     "name": "آيس كريم كاجو",
+     "note": "",
+     "group": "أمريكي وكاجو",
+     "image": "",
+     "price": 150,
+     "price2": null
+    },
+    {
+     "id": "s14-i06",
+     "name": "فته آيس كريم",
+     "note": "",
+     "group": "أمريكي وكاجو",
+     "image": "",
+     "price": 110,
+     "price2": null
+    },
+    {
+     "id": "s14-i07",
+     "name": "الأسد",
+     "note": "سوبيا + مانجو + فانيليا",
+     "group": "الغابة",
+     "image": "",
+     "price": 75,
+     "price2": null
+    },
+    {
+     "id": "s14-i08",
+     "name": "القرد",
+     "note": "سوبيا + مانجو + موز",
+     "group": "الغابة",
+     "image": "",
+     "price": 75,
+     "price2": null
+    },
+    {
+     "id": "s14-i09",
+     "name": "الفيل",
+     "note": "سوبيا + شيكولاتة + فانيليا",
+     "group": "الغابة",
+     "image": "",
+     "price": 75,
+     "price2": null
+    },
+    {
+     "id": "s14-i10",
+     "name": "النمر",
+     "note": "سوبيا + فراولة + فانيليا",
+     "group": "الغابة",
+     "image": "",
+     "price": 75,
+     "price2": null
+    },
+    {
+     "id": "s14-i11",
+     "name": "الحوت",
+     "note": "سوبيا + كنتالوب + فانيليا",
+     "group": "الغابة",
+     "image": "",
+     "price": 75,
+     "price2": null
+    },
+    {
+     "id": "s14-i12",
+     "name": "الغزال",
+     "note": "سوبيا + بلح + فانيليا",
+     "group": "الغابة",
+     "image": "",
+     "price": 75,
+     "price2": null
+    },
+    {
+     "id": "s14-i13",
+     "name": "ابن العصفور",
+     "note": "سوبيا + موز + فانيليا",
+     "group": "الغابة",
+     "image": "",
+     "price": 75,
+     "price2": null
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "slug": "حلويات",
+   "title": "حلويات",
+   "subtitle": "أرز ومقشططة ووافل",
+   "image": "img/sections/desserts.jpg",
+   "priceLabels": [
+    "",
+    ""
+   ],
+   "items": [
+    {
+     "id": "s15-i01",
+     "name": "أرز باللبن سادة",
+     "note": "",
+     "group": "أرز ومقشططة",
+     "image": "img/sections/rice.jpg",
+     "price": 35,
+     "price2": null
+    },
+    {
+     "id": "s15-i02",
+     "name": "أرز باللبن لوتس",
+     "note": "",
+     "group": "أرز ومقشططة",
+     "image": "",
+     "price": 55,
+     "price2": null
+    },
+    {
+     "id": "s15-i03",
+     "name": "أرز باللبن نوتيلا",
+     "note": "",
+     "group": "أرز ومقشططة",
+     "image": "",
+     "price": 55,
+     "price2": null
+    },
+    {
+     "id": "s15-i04",
+     "name": "أرز باللبن مكسرات",
+     "note": "",
+     "group": "أرز ومقشططة",
+     "image": "",
+     "price": 75,
+     "price2": null
+    },
+    {
+     "id": "s15-i05",
+     "name": "أرز باللبن مانجو قطع",
+     "note": "",
+     "group": "أرز ومقشططة",
+     "image": "",
+     "price": 65,
+     "price2": null
+    },
+    {
+     "id": "s15-i06",
+     "name": "أرز باللبن فواكه",
+     "note": "",
+     "group": "أرز ومقشططة",
+     "image": "",
+     "price": 70,
+     "price2": null
+    },
+    {
+     "id": "s15-i07",
+     "name": "قشطوطة نوتيلا",
+     "note": "",
+     "group": "أرز ومقشططة",
+     "image": "",
+     "price": 70,
+     "price2": null
+    },
+    {
+     "id": "s15-i08",
+     "name": "قشطوطة لوتس",
+     "note": "",
+     "group": "أرز ومقشططة",
+     "image": "",
+     "price": 70,
+     "price2": null
+    },
+    {
+     "id": "s15-i09",
+     "name": "قشطوطة كراميل",
+     "note": "",
+     "group": "أرز ومقشططة",
+     "image": "",
+     "price": 70,
+     "price2": null
+    },
+    {
+     "id": "s15-i10",
+     "name": "قشطوطة مانجو قطع",
+     "note": "",
+     "group": "أرز ومقشططة",
+     "image": "",
+     "price": 80,
+     "price2": null
+    },
+    {
+     "id": "s15-i11",
+     "name": "قشطوطة مكسرات",
+     "note": "",
+     "group": "أرز ومقشططة",
+     "image": "",
+     "price": 100,
+     "price2": null
+    },
+    {
+     "id": "s15-i12",
+     "name": "وافل نوتيلا",
+     "note": "",
+     "group": "الوافل",
+     "image": "",
+     "price": 70,
+     "price2": null
+    },
+    {
+     "id": "s15-i13",
+     "name": "وافل لوتس",
+     "note": "",
+     "group": "الوافل",
+     "image": "",
+     "price": 70,
+     "price2": null
+    },
+    {
+     "id": "s15-i14",
+     "name": "وافل وايت",
+     "note": "",
+     "group": "الوافل",
+     "image": "",
+     "price": 70,
+     "price2": null
+    },
+    {
+     "id": "s15-i15",
+     "name": "وافل أيس",
+     "note": "",
+     "group": "الوافل",
+     "image": "",
+     "price": 85,
+     "price2": null
+    },
+    {
+     "id": "s15-i16",
+     "name": "وافل فواكه قطع",
+     "note": "",
+     "group": "الوافل",
+     "image": "",
+     "price": 120,
+     "price2": null
+    },
+    {
+     "id": "s15-i17",
+     "name": "ميني بان كيك (12 قطعة)",
+     "note": "",
+     "group": "الوافل",
+     "image": "",
+     "price": 45,
+     "price2": null
+    },
+    {
+     "id": "s15-i18",
+     "name": "ميني بان كيك (24 قطعة)",
+     "note": "",
+     "group": "الوافل",
+     "image": "",
+     "price": 90,
+     "price2": null
+    },
+    {
+     "id": "s15-i19",
+     "name": "مولتن كيك",
+     "note": "",
+     "group": "الوافل",
+     "image": "",
+     "price": 85,
+     "price2": null
+    },
+    {
+     "id": "s15-i20",
+     "name": "ديب باستيو",
+     "note": "",
+     "group": "الوافل",
+     "image": "",
+     "price": 85,
+     "price2": null
+    },
+    {
+     "id": "s15-i21",
+     "name": "كب نوتيلا",
+     "note": "",
+     "group": "الوافل",
+     "image": "",
+     "price": 40,
+     "price2": null
+    }
+   ]
+  }
+ ]
+}

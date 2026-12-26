@@ -1,0 +1,11 @@
+{
+ "v": 1,
+ "alg": "AES-GCM",
+ "kdf": "PBKDF2-SHA256",
+ "iter": 250000,
+ "salt": "0Y/01s6HvLsM6eFZP0N9pg==",
+ "iv": "I2ve7J6gJM4817Vv",
+ "ct": "47zSONMDW5L4MYRhZWMzVg1FqrSyZnlWqP03Z0D/m+7c5PbUmW4eDE+cUfnTC1top1fRxNZhRdk=",
+ "repo": "yhyyalnahl-ai/menu-site",
+ "hint": "github.com"
+}
