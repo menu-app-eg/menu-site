@@ -10,6 +10,7 @@ const QRCode = require('qrcode');
 const createStore = require('./lib/store');
 const createAuth = require('./lib/auth');
 const pg = require('./lib/pg');
+const gh = require('./lib/ghstore');
 const createMedia = require('./lib/media');
 
 const ROOT = __dirname;
@@ -17,12 +18,14 @@ const DATA_DIR = process.env.DATA_DIR ? path.resolve(process.env.DATA_DIR) : pat
 const UPLOAD_DIR = path.join(DATA_DIR, 'uploads');
 fs.mkdirSync(UPLOAD_DIR, { recursive: true });
 
+// Durability order: GitHub repo (no extra account) -> Postgres -> local disk.
+const durable = gh.enabled ? gh : (pg.enabled ? pg : null);
 const store = createStore(
   path.join(DATA_DIR, 'data.json'),
   path.join(ROOT, 'data', 'seed.json'),
-  pg.enabled ? { onSave: (d) => pg.save(d) } : undefined
+  durable ? { onSave: (d) => durable.save(d) } : undefined
 );
-const media = createMedia(UPLOAD_DIR, pg);
+const media = createMedia(UPLOAD_DIR, [durable]);
 
 const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || 'menuka2026';
 const SESSION_SECRET = process.env.SESSION_SECRET ||
@@ -337,34 +340,35 @@ app.use((err, req, res, next) => {
 });
 
 (async () => {
-  if (pg.enabled) {
+  if (durable) {
+    const label = gh.enabled ? 'github' : 'postgres';
     let lastErr = null;
     for (let attempt = 1; attempt <= 4; attempt++) {
       try {
-        const remote = await pg.load();
+        const remote = await durable.load();
         if (remote) {
           store.replace(remote);
-          console.log('data: postgres (loaded)');
+          console.log(`data: ${label} (loaded)`);
         } else {
           store.get();
-          await pg.save(store.get());
-          console.log('data: postgres (seeded from data/seed.json)');
+          await durable.save(store.get());
+          console.log(`data: ${label} (seeded from data/seed.json)`);
         }
         lastErr = null;
         break;
       } catch (e) {
         lastErr = e;
-        console.error(`postgres connect failed (attempt ${attempt}):`, e.message);
+        console.error(`${label} connect failed (attempt ${attempt}):`, e.message);
         await new Promise((r) => setTimeout(r, 2000));
       }
     }
     if (lastErr) {
-      console.error('could not reach DATABASE_URL, exiting');
+      console.error('could not reach the durable store, exiting');
       process.exit(1);
     }
   } else {
     store.get();
-    console.log(`data: ${store.file} (no DATABASE_URL set)`);
+    console.log(`data: ${store.file} (no durable store configured)`);
   }
 
   app.listen(PORT, () => {
@@ -372,7 +376,7 @@ app.use((err, req, res, next) => {
     console.log(`admin: http://localhost:${PORT}/admin`);
   });
 
-  const bye = async () => { try { await pg.flush(); } catch (e) {} process.exit(0); };
+  const bye = async () => { try { await durable.flush(); } catch (e) {} process.exit(0); };
   process.on('SIGTERM', bye);
   process.on('SIGINT', bye);
 })();
